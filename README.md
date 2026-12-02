@@ -8,4 +8,4 @@
 *ну и что такого*
 ---
 
-![image](https://www.ozon.ru/product/smeshnaya-otkrytka-prikol-1480042381/)
+![image](./creampie.jpg)
